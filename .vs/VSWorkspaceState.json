@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\eCommerce.Core",
+    "\\eCommerce.Web",
+    "\\eCommerce.Web\\Areas",
+    "\\eCommerce.Web\\Areas\\Admin",
+    "\\eCommerce.Web\\Areas\\Identity",
+    "\\eCommerce.Web\\Areas\\Identity\\Pages",
+    "\\eCommerce.Web\\Pages"
+  ],
+  "SelectedNode": "\\eCommerce.Web\\Pages\\Index.cshtml.cs",
+  "PreviewInSolutionExplorer": false
+}
